@@ -12,7 +12,7 @@ version = '1.0'
 
 android {
     namespace = 'org.dicekeys.crypto.seeded'
-    ndkVersion '23.1.7779620' // Latest LTS
+    ndkVersion '28.2.13676358' // Latest Stable
 
     compileSdkVersion 32
     buildToolsVersion "32.0.0"
